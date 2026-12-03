@@ -22,7 +22,7 @@ My lookup functions ran twice, so each list held **188** values instead of **94*
 
 ## Project status
 - [x] Data collection with the SpaceX API
-- [] Data collection with web scraping
+- [x] Data collection with web scraping
 - [ ] Data wrangling and landing labels
 - [ ] Exploratory data analysis (SQL and visualization)
 - [ ] Interactive map and dashboard
