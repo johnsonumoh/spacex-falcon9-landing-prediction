@@ -25,8 +25,8 @@ My lookup functions ran twice, so each list held **188** values instead of **94*
 - [x] Data collection with web scraping
 - [x] Data wrangling and landing labels
 - [x] Exploratory data analysis (SQL and visualization)
-- [ ] Interactive map and dashboard
-- [ ] Machine learning models and comparison
+- [x] Interactive map and dashboard
+- [x] Machine learning models and comparison
 
 ## Tools
 Python, pandas, NumPy, requests, BeautifulSoup, scikit-learn, Plotly, Jupyter
